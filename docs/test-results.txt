@@ -1,0 +1,11 @@
+PASS | Unique IDs | input: patient, doctor | expected: true | actual: true
+PASS | Invalid constructor input | input: ' ', 150, '', -1 | expected: Unknown,0,Not assigned,0.0 | actual: Unknown,0,Not assigned,0.0
+PASS | Invalid setters | input: null, -5, NaN | expected: Doc,40,100.0 | actual: Doc,40,100.0
+PASS | Charge | input: 2000 to 5000 | expected: 7000.0 | actual: 7000.0
+PASS | Payment | input: 3000 from 7000 | expected: 4000.0 | actual: 4000.0
+PASS | Overpayment | input: 5000 from 4000 | expected: false | actual: false
+PASS | Balance unchanged | input: - | expected: 4000.0 | actual: 4000.0
+PASS | Bad amount | input: 0.0 | expected: false,false,4000.0 | actual: false,false,4000.0
+PASS | Bad amount | input: -1.0 | expected: false,false,4000.0 | actual: false,false,4000.0
+PASS | Bad amount | input: NaN | expected: false,false,4000.0 | actual: false,false,4000.0
+PASS | Bad amount | input: Infinity | expected: false,false,4000.0 | actual: false,false,4000.0

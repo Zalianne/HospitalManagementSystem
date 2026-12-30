@@ -1,0 +1,67 @@
+All people:
+[Patient] ID: 1, Name: Aliya Serik, Age: 25, Diagnosis: Flu, Balance: 5000.0, Card: P-1
+[Patient] ID: 2, Name: Daniyar Omar, Age: 40, Diagnosis: Migraine, Balance: 0.0, Card: P-2
+[Patient] ID: 3, Name: Madina Kairat, Age: 31, Diagnosis: Allergy, Balance: 0.0, Card: P-3
+[Doctor] ID: 4, Name: Arman Bekov, Age: 45, Specialization: Therapist, Salary: 500000.0, Badge: D-4
+[Doctor] ID: 5, Name: Dana Nurlan, Age: 38, Specialization: Neurologist, Salary: 550000.0, Badge: D-5
+[Doctor] ID: 6, Name: Timur Aset, Age: 50, Specialization: Allergist, Salary: 520000.0, Badge: D-6
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Doctor ID: New specialization: Success: specialization updated.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Appointment (Date: 2027-01-11, Time: 09:00, Room: 101)
+[Patient] ID: 1, Name: Aliya Serik, Age: 25, Diagnosis: Flu, Balance: 5000.0, Card: P-1
+[Doctor] ID: 4, Name: Arman Bekov, Age: 45, Specialization: Surgeon, Salary: 500000.0, Badge: D-4
+Appointment (Date: 2027-01-11, Time: 10:30, Room: 205)
+[Patient] ID: 2, Name: Daniyar Omar, Age: 40, Diagnosis: Migraine, Balance: 0.0, Card: P-2
+[Doctor] ID: 5, Name: Dana Nurlan, Age: 38, Specialization: Neurologist, Salary: 550000.0, Badge: D-5
+Appointment (Date: 2027-01-12, Time: 14:00, Room: 103)
+[Patient] ID: 3, Name: Madina Kairat, Age: 31, Diagnosis: Allergy, Balance: 0.0, Card: P-3
+[Doctor] ID: 6, Name: Timur Aset, Age: 50, Specialization: Allergist, Salary: 520000.0, Badge: D-6
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Person ID: Error: person not found.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Error: invalid menu option.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Error: invalid menu option.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Person ID: Error: person not found.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Patient ID: Amount: Success. Balance: 7000.0
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Patient ID: Amount: Error: operation rejected.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Patient ID: Amount: Error: operation rejected.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Doctor ID: New specialization: Error: blank value.
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Department: General Medicine
+  #4 Arman Bekov - Surgeon
+  #6 Timur Aset - Allergist
+Department: Neurology
+  #5 Dana Nurlan - Neurologist
+
+1 Patients  2 Doctors  3 Departments  4 Appointments  5 Find person
+6 Add charge  7 Pay bill  8 Update specialization  0 Exit
+Choice: Goodbye!
